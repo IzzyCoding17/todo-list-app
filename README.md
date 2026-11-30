@@ -1,17 +1,12 @@
-# untitled2
+# Todo application
 
-A new Flutter project.
+made a Todo application using flutter
 
-## Getting Started
+# Features
+- Ability to add a todo list
+- Ability to tick out the todo list
+- Ability to delete the todo list
 
-This project is a starting point for a Flutter application.
+![image](assest/Screenshot_30-11-2026_201029_localhost.jpeg)
+![](todo list.jpeg)
 
-A few resources to get you started if this is your first Flutter project:
-
-- [Learn Flutter](https://docs.flutter.dev/get-started/learn-flutter)
-- [Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Flutter learning resources](https://docs.flutter.dev/reference/learning-resources)
-
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
