@@ -7,6 +7,6 @@ made a Todo application using flutter
 - Ability to tick out the todo list
 - Ability to delete the todo list
 
-![Uploading Screenshot_30-11-2026_201029_localhost.jpeg…]()
-![Uploading todo list.jpeg…]()
+![image](Screenshot_30-11-2026_201029_localhost.jpeg)
+![todo list.jpeg]()
 
