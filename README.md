@@ -8,5 +8,5 @@ made a Todo application using flutter
 - Ability to delete the todo list
 
 ![image](assest/Screenshot_30-11-2026_201029_localhost.jpeg)
-![image](todo_list.jpeg)
+![image](assest/todo_list.jpeg)
 
